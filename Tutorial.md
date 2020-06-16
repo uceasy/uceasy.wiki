@@ -1,4 +1,4 @@
-## Installation
+# Installation
 
 We provide binaries for Linux statically linked against [musl libc](https://musl.libc.org/), they were created using [PyOxidizer](https://github.com/indygreg/PyOxidizer), download it from the latest [release](https://github.com/uceasy/uceasy/releases/latest). If you prefer __UCEasy__ is also available at [PyPI](https://pypi.org/project/uceasy/).
 ```
@@ -24,7 +24,7 @@ And then install PHYLUCE.
 conda install phyluce
 ```
 
-## Quick Start
+# Quick Start
 
 The CLI has 3 sub-commands, quality-control, assembly and phylogenomics. Each of then described at PHYLUCE's documentation at [Quality Control](https://phyluce.readthedocs.io/en/latest/quality-control.html), [Assembly](https://phyluce.readthedocs.io/en/latest/assembly.html) and [UCE Phylogenomics](https://phyluce.readthedocs.io/en/latest/uce-processing.html).
 If you are coming from PHYLUCE most of the options should be pretty familiar, but UCEasy tries to choose default values whenever possible, making it easier to execute the pipeline.
