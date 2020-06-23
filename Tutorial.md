@@ -1,10 +1,5 @@
 # Installation
 
-We provide binaries for Linux statically linked against [musl libc](https://musl.libc.org/), they were created using [PyOxidizer](https://github.com/indygreg/PyOxidizer), download it from the latest [release](https://github.com/uceasy/uceasy/releases/latest). If you prefer __UCEasy__ is also available at [PyPI](https://pypi.org/project/uceasy/).
-```
-pip install uceasy
-```
-
 Make sure you have a working installation of PHYLUCE, check out the insthttps://github.com/faircloth-lab/illumiprocessor/allation guide at [PHYLUCE's documentation](https://phyluce.readthedocs.io/en/latest/installation.html).
 
 
@@ -22,6 +17,11 @@ conda activate phyluce
 And then install PHYLUCE.
 ```
 conda install phyluce
+```
+
+We provide binaries for Linux statically linked against [musl libc](https://musl.libc.org/), they were created using [PyOxidizer](https://github.com/indygreg/PyOxidizer), download it from the latest [release](https://github.com/uceasy/uceasy/releases/latest). If you prefer __UCEasy__ is also available at [PyPI](https://pypi.org/project/uceasy/).
+```
+pip install uceasy
 ```
 
 # Quick Start
