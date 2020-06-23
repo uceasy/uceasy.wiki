@@ -26,7 +26,7 @@ pip install uceasy
 
 # Quick Start
 
-The CLI has 3 sub-commands, quality-control, assembly and phylogenomics. Each of then described at PHYLUCE's documentation at [Quality Control](https://phyluce.readthedocs.io/en/latest/quality-control.html), [Assembly](https://phyluce.readthedocs.io/en/latest/assembly.html) and [UCE Phylogenomics](https://phyluce.readthedocs.io/en/latest/uce-processing.html).
+The CLI (Comand-Line Interface) has 3 sub-commands, **quality-control**, **assembly** and **phylogenomics**. Each of then described at PHYLUCE's documentation at [Quality Control](https://phyluce.readthedocs.io/en/latest/quality-control.html), [Assembly](https://phyluce.readthedocs.io/en/latest/assembly.html) and [UCE Phylogenomics](https://phyluce.readthedocs.io/en/latest/uce-processing.html).
 If you are coming from PHYLUCE most of the options should be pretty familiar, but UCEasy tries to choose default values whenever possible, making it easier to execute the pipeline.
 
 Create a directory for this tutorial and download the data from figshare.
@@ -55,7 +55,7 @@ uceasy assembly clean-fastq/
 ```
 It will create the directory "assemblies" and the contigs at "assemblies/contigs".
 
-__NOTE: By default the commands use all CPU threads available but you can specify it with the --threads flag.__
+__NOTE: By default, the commands use all CPU threads available but you can specify it with the --threads flag.__
 
 ### Phylogenomics
 
