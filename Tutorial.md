@@ -1,6 +1,6 @@
 # Installation
 
-Make sure you have a working installation of PHYLUCE, check out the insthttps://github.com/faircloth-lab/illumiprocessor/allation guide at [PHYLUCE's documentation](https://phyluce.readthedocs.io/en/latest/installation.html).
+Make sure you have a working installation of PHYLUCE, check out the https://github.com/faircloth-lab/illumiprocessor/installation guide at [PHYLUCE's documentation](https://phyluce.readthedocs.io/en/latest/installation.html).
 
 
 For a quick setup, install [conda](https://docs.conda.io/en/latest/) and set up the conda channels with [bioconda](https://bioconda.github.io/).
