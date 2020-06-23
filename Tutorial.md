@@ -1,6 +1,6 @@
 # Installation
 
-Make sure you have a working installation of PHYLUCE, check out the https://phyluce.readthedocs.io/en/latest/installation.html guide at [PHYLUCE's documentation](https://phyluce.readthedocs.io/en/latest/installation.html).
+Make sure you have a working installation of PHYLUCE, check out the installation guide at [PHYLUCE's documentation](https://phyluce.readthedocs.io/en/latest/installation.html).
 
 
 For a quick setup, install [conda](https://docs.conda.io/en/latest/) and set up the conda channels with [bioconda](https://bioconda.github.io/).
