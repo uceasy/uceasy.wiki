@@ -34,9 +34,9 @@ Create a directory for this tutorial and download the data from figshare.
 mkdir uceasy-tutorial
 cd uceasy-tutorial
 
-# download and extract the data from the file "tutorial.zip"
-wget -O tutorial.zip https://ndownloader.figshare.com/articles/1284521/versions/1
-unzip tutorial.zip
+# download and extract the data for this tutorial
+wget -O tutorial.tar.gz https://ndownloader.figshare.com/files/23456207
+tar -xfv tutorial.tar.gz
 ```
 
 ### Quality Control
