@@ -36,7 +36,7 @@ cd uceasy-tutorial
 
 # download and extract the data for this tutorial
 wget -O tutorial.tar.gz https://ndownloader.figshare.com/files/23456207
-tar -xfv tutorial.tar.gz
+tar -xf tutorial.tar.gz
 ```
 
 ### Quality Control
