@@ -1,7 +1,7 @@
 ## Software Architecture
 
-<p>
-    <img src="docs/img/uceasy_architecture.png">
+<p align="center">
+    <img src="img/uceasy_architecture.png">
 </p>
 
 UCEasy has an extensible software architecture that makes use of [Desing Patterns](https://sourcemaking.com/design_patterns), most notably the [Facade Pattern](https://sourcemaking.com/design_patterns/facade).<br>
