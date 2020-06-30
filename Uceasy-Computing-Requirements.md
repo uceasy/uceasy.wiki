@@ -18,6 +18,6 @@ Once you have checked you have Python3 available you can load it *before* try to
 
 ``$ load PythonXXX``
 
-:memo: markdown Make sure you have load it while you are writing your scripts to submit jobs on HPC!
+:memo: Make sure you have load it while you are writing your scripts to submit jobs on HPC!
 
 ---
