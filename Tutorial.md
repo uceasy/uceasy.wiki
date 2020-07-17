@@ -33,12 +33,12 @@ $ pip install uceasy
 The CLI (Comand-Line Interface) has 3 sub-commands, **quality-control**, **assembly** and **phylogenomics**. Each of then described at PHYLUCE's documentation at [Quality Control](https://phyluce.readthedocs.io/en/latest/quality-control.html), [Assembly](https://phyluce.readthedocs.io/en/latest/assembly.html) and [UCE Phylogenomics](https://phyluce.readthedocs.io/en/latest/uce-processing.html).
 If you are coming from PHYLUCE most of the options should be pretty familiar, but UCEasy tries to choose default values whenever possible, making it easier to execute the pipeline.
 
-Create a directory for this tutorial and download the data from figshare.
+Create a directory for this tutorial
 ```
 $ mkdir uceasy-tutorial
 $ cd uceasy-tutorial
 ```
-And download and extract the data for this tutorial
+Download and extract the tutorial required data
 ```
 $ wget -O tutorial.tar.gz https://ndownloader.figshare.com/files/23456207
 $ tar -xf tutorial.tar.gz
