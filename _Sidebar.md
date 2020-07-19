@@ -1,5 +1,5 @@
 * [Uceasy Wiki Home](Home)
-* [Installing Uceasy](Tutorial)
+* [Installing Uceasy](Installation)
     * [Uceasy Computing Requirements](Uceasy-Computing-Requirements)
 * [Running Uceasy](Running-Uceasy)
     * 1 [Quality-Control](QualityControl-Uceasy)
