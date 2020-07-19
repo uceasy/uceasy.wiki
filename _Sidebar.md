@@ -5,3 +5,4 @@
     * 1 [Quality-Control](QualityControl-Uceasy)
     * 2 [Assembly](Assembly-Uceasy)
     * 3 [Phylogenomics](Phylogenomics-Uceasy)
+* [Creating the CSV file](Creating-the-CSV-file)
