@@ -1,6 +1,6 @@
 ### Assembly
 
-UCEasy has two options for assembly, [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki) and [SPades](https://github.com/ablab/spades). The default is SPades because it usually works better and Trinity might not always work as expected. Those two should cover most use cases. For the assembly command, provide a directory with the trimmed fastq files obtained in the [Quality-Control](QualityControl-Uceasy) step. We are gonna call it ```clean-fastq``` for now.
+UCEasy has two options for assembly, [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki) and [SPades](https://github.com/ablab/spades). The default is SPades because it usually works better and Trinity might not always work as expected. Those two should cover most use cases. For the assembly command, provide a directory with the trimmed fastq files obtained in the [Quality-Control](QualityControl-Uceasy) step, ```clean-fastq``` in this example.
 
 ```
 $ uceasy assembly clean-fastq/
