@@ -1,7 +1,7 @@
 * [Uceasy Wiki Home](Home)
 * [Installing Uceasy](Installation)
     * [Uceasy Computing Requirements](Uceasy-Computing-Requirements)
-* [Running Uceasy](Running)
+* [Running UCEasy](Running-UCEasy)
     * 1 [Quality-Control](QualityControl)
     * 2 [Assembly](Assembly)
     * 3 [Phylogenomics](Phylogenomics)
