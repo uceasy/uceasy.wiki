@@ -1,6 +1,6 @@
 ## Installing PHYLUCE
 
-:warning: Installing PHYLUCE is necessary because UCEasy is a wrapper around it, also check out the installation guide at [PHYLUCE's documentation](https://phyluce.readthedocs.io/en/latest/installation.html).
+:warning: Installing PHYLUCE 1.6* is necessary because UCEasy is a wrapper around it, also check out the installation guide at [PHYLUCE's documentation](https://phyluce.readthedocs.io/en/latest/installation.html).
 
 For a quick setup, install [conda](https://docs.conda.io/en/latest/) and set up the conda channels with [bioconda](https://bioconda.github.io/).
 ```
