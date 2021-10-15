@@ -6,4 +6,4 @@
     * 2 [Assembly](Assembly)
     * 3 [Phylogenomics](Phylogenomics)
 * [Creating the CSV file](Creating-the-CSV-file)
-* [CLI Parameters](CLI Parameters)
+* [CLI Parameters](CLI-Parameters)
