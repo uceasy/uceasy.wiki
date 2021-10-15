@@ -3,6 +3,15 @@
 
 The directory ```raw-fastq``` contains untrimmed fastq data. So first step is to clean the read data of adapter contamination and low quality bases. We will use the quality-control command, which is a wrapper for another tool written by Faircloth which is called [Illumiprocessor](https://illumiprocessor.readthedocs.io/en/latest/index.html). To run this command we need to specify a directory with the raw reads and a csv file with adapters and barcode information, use ```raw-fastq``` and ```sheet.csv```.
 
+You can prepare a table as follow and save as sheet.csv file. 
+
+|  Sample | i7_Barcode | i5_Barcode | i7_Barcode | i5_Barcode |
+| --------------- | --------------- | --------------- | --------------- | --------------- |
+| Bali-B43 | TACAGC |   | AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC*ATCTCGTATGCCGTCTTCTGCTTG | AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT |
+| BTC580-B44 | TATAAT |   |   |   |
+| DOT6948-B46 | TCCCGA |   |   |   |
+
+After preparing your sheet.csv you are ready to run the following command line from UCEasy:
 
 ```
 $ uceasy quality-control raw-fastq/ sheet.csv
