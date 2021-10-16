@@ -1,4 +1,4 @@
-The CLI (Comand-Line Interface) has 3 sub-commands, **quality-control**, **assembly** and **phylogenomics**. Each of then described at PHYLUCE's documentation at [Quality Control](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#clean-the-read-data), [Assembly](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#assemble-the-data) and [UCE Phylogenomics](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#finding-uce-loci).
+The CLI (Comand-Line Interface) has 3 sub-commands, **quality-control**, **assembly** and **alignment**. Each of then described at PHYLUCE's documentation at [Quality Control](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#clean-the-read-data), [Assembly](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#assemble-the-data) and [UCE Phylogenomics](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#finding-uce-loci).
 If you are coming from PHYLUCE most of the options should be pretty familiar, but UCEasy tries to choose default values whenever possible, making it easier to execute the pipeline.
 
 Create a directory for this tutorial
@@ -32,11 +32,11 @@ __NOTE: By default, the commands use all CPU threads available but you can speci
 
 ### Phylogenomics
 
-This is the pipeline at [UCE Phylogenomics](https://phyluce.readthedocs.io/en/latest/tutorial-one.html), all the steps were aggregated into the phylogenomics command and you will need to provide the contigs directory at "assemblies/contigs", the set of UCE probes to use, which in this tutorial is Tetrapods-UCE-2.5Kv1 (probes.fasta) described as part of [Faircloth et al. 2012](http://doi.org/10.1093/sysbio/SYS004), and the completeness percentage of the [final data matrices](https://phyluce.readthedocs.io/en/latest/tutorial-one.html#final-data-matrices), we will also use the optional flags --incomplete-matrix and --internal-trimming.
+This is the pipeline at [UCE Phylogenomics](https://phyluce.readthedocs.io/en/latest/tutorial-one.html), all the steps were aggregated into the alignment command and you will need to provide the contigs directory at "assemblies/contigs", the set of UCE probes to use, which in this tutorial is Tetrapods-UCE-2.5Kv1 (probes.fasta) described as part of [Faircloth et al. 2012](http://doi.org/10.1093/sysbio/SYS004), and the completeness percentage of the [final data matrices](https://phyluce.readthedocs.io/en/latest/tutorial-one.html#final-data-matrices), we will also use the optional flags --incomplete-matrix and --internal-trimming.
 ```
-$ uceasy phylogenomics --incomplete-matrix --internal-trimming --percent 0.75 assemblies/contigs/ probes.fasta
+$ uceasy alignment --incomplete-matrix --internal-trimming --percent 0.75 assemblies/contigs/ probes.fasta
 ```
 All the data produced by the pipeline will be in the "alignments" directory.
 
-Congratulations you just finished executing the Uceasy's phylogenomics pipeline 🎉.
+Congratulations you just finished executing the UCEasy's phylogenomics pipeline 🎉.
 

@@ -132,11 +132,11 @@ Sensitivity for reconstructing lowly expressed transcripts. (trinity only)
 Show this message and exit.
 
 
-# UCE Alignment and Extraction
+# Alignment
 ```-a, --aligner TEXT        ``` 
 
 
-Aligner program to use.
+Aligner program to use. Available: mafft, muscle. (default: mafft)
 
 
 ```-c, --charsets            ``` 
@@ -154,7 +154,7 @@ Number of computer threads to use. (default: all available)
 ```-o, --output TEXT         ``` 
 
 
-Output directory. (default: phylogenomics)
+Output directory. (default: alignments)
 
 
 ```--incomplete-matrix       ``` 
