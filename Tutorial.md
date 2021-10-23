@@ -1,4 +1,10 @@
-The CLI (Comand-Line Interface) has 3 sub-commands, **trim**, **assemble** and **align**. Each of then described at PHYLUCE's documentation at [Quality Control](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#clean-the-read-data), [Assembly](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#assemble-the-data) and [UCE Phylogenomics](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#finding-uce-loci).
+The CLI (Comand-Line Interface) has 3 sub-commands:
+```
+$ uceasy trim
+$ uceasy assemble
+$ uceasy align
+```
+They were designed according to the PHYLUCE's documentation at [Quality Control](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#clean-the-read-data), [Assembly](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#assemble-the-data) and [Aligning UCE loci](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#aligning-uce-loci). Also check out the```--help``` command of each of them. eg. ```uceasy trim --help```.
 If you are coming from PHYLUCE most of the options should be pretty familiar, but UCEasy tries to choose default values whenever possible, making it easier to execute the pipeline.
 
 Create a directory for this tutorial
@@ -22,11 +28,11 @@ It will create the directory "clean-fastq" with the clean reads.
 
 ### Assembly
 
-UCEasy has four options for assembly, [SPades](https://github.com/ablab/spades), [Trinity](https://github.com/trinityrnaseq/trinityrnaseq), [Velvet](https://github.com/dzerbino/velvet) and [ABySS](https://github.com/bcgsc/abyss). You can choose either of them using the --assembler flag but the default is SPades because it works better in most cases. For the assembly command, provide the "clean-fastq" directory obtained in the previous step.
+UCEasy has four options for assembly, [SPades](https://github.com/ablab/spades), [Trinity](https://github.com/trinityrnaseq/trinityrnaseq), [Velvet](https://github.com/dzerbino/velvet) and [ABySS](https://github.com/bcgsc/abyss). You can choose either of them by using the --assembler flag but the default is SPades because it works better in most cases. For the assembly command, provide the "clean-fastq" directory obtained in the previous step.
 ```
 $ uceasy assemble clean-fastq/
 ```
-It will create the directory "spades-assemblies" and the contigs at "spades-assemblies/contigs" if SPAdes was the assembler you chose (it will follow the form <assembler>-assemblies).
+It will create the directory "spades-assemblies" and the contigs at "spades-assemblies/contigs" if SPAdes was the assembler you chose (it will follow the form \<assembler\>-assemblies).
 
 __NOTE: By default, the commands use all CPU threads available but you can specify it with the --threads flag.__
 
@@ -44,5 +50,5 @@ $ uceasy align --internal-trimming --percent 95 assemblies/contigs/ probes.fasta
 
 All the data produced in this step will be in the "alignments" directory.
 
-Congratulations you just finished executing the Uceasy's phylogenomics pipeline 🎉.
+Congratulations you just finished executing the UCEasy's phylogenomics pipeline 🎉.
 
