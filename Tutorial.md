@@ -6,6 +6,17 @@ $ uceasy align
 ```
 They were designed according to the PHYLUCE's documentation at [Quality Control](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#clean-the-read-data), [Assembly](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#assemble-the-data) and [Aligning UCE loci](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#aligning-uce-loci). Also check out the ```--help``` command of each of them. eg. ```uceasy trim --help```.
 
+A UCEasy command has the following structure:
+```
+$ uceasy align --internal-trimming --percent 95 assemblies/contigs/ probes.fasta
+```
+
+```uceasy``` the name of the program.
+```align``` a sub-command.
+```--internal-trimming``` a flag, an argument without a value.
+```--percent 95``` an argument with an associated value.
+```asemblies/contigs/``` and ```probes.fasta``` positional arguments, file or directory on a determinated position in the command.
+
 If you are coming from PHYLUCE most of the options should be pretty familiar, but UCEasy tries to choose default values whenever possible, making it easier to execute the pipeline.
 
 Create a directory for this tutorial
