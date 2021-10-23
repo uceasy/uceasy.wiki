@@ -1,8 +1,8 @@
 # Phylogenomics and biogeography of the world’s thrushes (Aves, Turdus): new evidence for a more parsimonious evolutionary history
 
-__UPDATED: 2021-10-23. UCEasy v0.4, PHYLUCE 1.6.8.___
+__UPDATED: 2021-10-23. UCEasy v0.4, PHYLUCE 1.6.8.__
 
-This documents describes step-by-step how to reproduce the UCE analysis presented at the work of [Batista et al. 2020](http://dx.doi.org/10.1098/rspb.2019.2400). For pre-processing of UCE data, the original study used PHYLUCE exclusively but this document will demostrate how you can use UCEasy to accomplish the same task.
+This documents describes step-by-step how to reproduce the UCE analysis presented at the work of [Batista et al. 2020](http://dx.doi.org/10.1098/rspb.2019.2400). For pre-processing of UCE data, the original study used PHYLUCE exclusively but here we'll demostrate how you can use UCEasy to accomplish the same task.
 
 It is assumed you already have a working installation of both UCEasy and PHYLUCE, if not check out the [Installation](https://github.com/uceasy/uceasy/wiki/Installation) page. A machine with at least 16GB of RAM, 12 processor units and Ubuntu 20.04 LTS is recommended (Other linux distributions might also work but are not tested as extensively), be aware it might take somewhere between 2-3 days to complete. 
 
@@ -39,3 +39,27 @@ SRA
     └── SRR10240655.sra
 ```
 
+## Convert to the fastq format
+
+To convert the \*.sra files into the fastq format, use the "fasterq-dump" utility from the sra-toolkit, we'll dump it into the new "raw-fastq" folder. Compress the \*.fastq files using gzip (or pigz).
+```
+$ mkdir raw-fastq
+$ fasterq-dump -O raw-fastq/ SRA/*
+$ gzip raw-fastq/*
+```
+
+The raw-fastq folder should look like this:
+```
+testraw-fastq/
+├── SRR10240647_1.fastq.gz
+├── SRR10240647_2.fastq.gz
+├── SRR10240648_1.fastq.gz
+├── SRR10240648_2.fastq.gz
+...
+├── SRR10240649_1.fastq.gz
+├── SRR10240649_2.fastq.gz
+├── SRR10240650_1.fastq.gz
+└── SRR10240650_2.fastq.gz
+```
+
+# Quality Control of raw reads
