@@ -11,15 +11,15 @@ A UCEasy command has the following structure:
 $ uceasy align --internal-trimming --percent 95 assemblies/contigs/ probes.fasta
 ```
 
-```uceasy```: the name of the program.
+```uceasy``` the name of the program.
 
-```align```: a sub-command.
+```align``` a sub-command.
 
-```--internal-trimming```: a flag, an argument without a value.
+```--internal-trimming``` a flag, an argument without a value.
 
-```--percent 95```: an argument with an associated value.
+```--percent 95``` an argument with an associated value.
 
-```asemblies/contigs/``` and ```probes.fasta```: positional arguments, file or directory on a determinated position in the command.
+```asemblies/contigs/``` and ```probes.fasta``` positional arguments, file or directory on a determinated position in the command.
 
 If you are coming from PHYLUCE most of the options should be pretty familiar, but UCEasy tries to choose default values whenever possible, making it easier to execute the pipeline.
 
