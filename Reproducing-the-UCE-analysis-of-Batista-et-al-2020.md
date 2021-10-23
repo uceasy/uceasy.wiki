@@ -63,3 +63,14 @@ testraw-fastq/
 ```
 
 # Quality Control of raw reads
+
+Download the CSV file required for UCEasy's trim command.
+```
+$ wget -O uceasy-trim-sheet.csv https://figshare.com/ndownloader/files/31171222
+```
+Our samples uses a different pattern for the reads 1 and 2 (\_1.fastq.gz and \_2.fastq.gz) so we need to specify it to UCEasy through the arguments --r1-pattern and --r2-pattern. It is a good practice to create a directory for storing the logs of programs, we'll call it "logs". Finally the clean reads will go to the "clean-fastq" directory.
+```
+$ mkdir logs
+$ uceasy trim --r1-pattern _1.fastq.gz --r1-pattern _2.fastq.gz -o clean-fastq -l logs/ raw-fastq/ uceasy-trim-sheet.csv
+
+```
