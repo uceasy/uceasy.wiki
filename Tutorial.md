@@ -4,7 +4,8 @@ $ uceasy trim
 $ uceasy assemble
 $ uceasy align
 ```
-They were designed according to the PHYLUCE's documentation at [Quality Control](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#clean-the-read-data), [Assembly](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#assemble-the-data) and [Aligning UCE loci](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#aligning-uce-loci). Also check out the```--help``` command of each of them. eg. ```uceasy trim --help```.
+They were designed according to the PHYLUCE's documentation at [Quality Control](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#clean-the-read-data), [Assembly](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#assemble-the-data) and [Aligning UCE loci](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#aligning-uce-loci). Also check out the ```--help``` command of each of them. eg. ```uceasy trim --help```.
+
 If you are coming from PHYLUCE most of the options should be pretty familiar, but UCEasy tries to choose default values whenever possible, making it easier to execute the pipeline.
 
 Create a directory for this tutorial
@@ -36,9 +37,9 @@ It will create the directory "spades-assemblies" and the contigs at "spades-asse
 
 __NOTE: By default, the commands use all CPU threads available but you can specify it with the --threads flag.__
 
-### UCE Alignment and Extraction
+### Alignment and Extraction of UCE loci
 
-This is the pipeline at [UCE Phylogenomics](https://phyluce.readthedocs.io/en/latest/tutorial-one.html), all the steps were aggregated into the ```align``` command and you will need to provide the contigs directory at "assemblies/contigs", the set of UCE probes to use, which in this tutorial is Tetrapods-UCE-2.5Kv1 (probes.fasta, also available at https://github.com/faircloth-lab/uce-probe-sets) described by [Faircloth et al. 2012](http://doi.org/10.1093/sysbio/SYS004), and the completeness percentage of the [final data matrices](https://phyluce.readthedocs.io/en/latest/tutorial-one.html#final-data-matrices) (75% by default).
+This is the pipeline at [Aligning UCE loci](https://phyluce.readthedocs.io/en/latest/tutorials/tutorial-1.html#aligning-uce-loci), all the steps were aggregated into the ```align``` command and you will need to provide the contigs directory at "assemblies/contigs", the set of UCE probes to use, which in this tutorial is Tetrapods-UCE-2.5Kv1 (probes.fasta, also available at https://github.com/faircloth-lab/uce-probe-sets) described by [Faircloth et al. 2012](http://doi.org/10.1093/sysbio/SYS004), and the completeness percentage of the [final data matrices](https://phyluce.readthedocs.io/en/latest/tutorial-one.html#final-data-matrices) (75% by default).
 ```
 $ uceasy align assemblies/contigs/ probes.fasta
 ```
