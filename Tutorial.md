@@ -21,6 +21,12 @@ $ uceasy align --internal-trimming --percent 95 assemblies/contigs/ probes.fasta
 
 ```asemblies/contigs/``` and ```probes.fasta``` positional arguments, file or directory on a determinated position in the command.
 
+This is what typing ```uceasy align --help``` says:
+
+```Usage: uceasy align [OPTIONS] CONTIGS PROBES```
+
+```[OPTIONS]``` can be either flags or arguments with values, positional arguments are always in the end.
+
 If you are coming from PHYLUCE most of the options should be pretty familiar, but UCEasy tries to choose default values whenever possible, making it easier to execute the pipeline.
 
 Create a directory for this tutorial
