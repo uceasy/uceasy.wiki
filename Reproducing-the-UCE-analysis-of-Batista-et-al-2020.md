@@ -147,7 +147,7 @@ NOTE: This is already [fixed](https://github.com/faircloth-lab/phyluce/commit/a8
 
 If you built SPAdes from source, change the location of the binary to point to your SPAdes-3.12.0/ folder.
 So the line containing ```spades:$CONDA/bin/spades.py``` **assuming the SPAdes-3.12.0/ folder is in your home directory** should be replaced by ```spades:~/SPAdes-3.12.0/spades.py```.
-If SPAdes-3.12.0/ is elsewhere, put the full path to it like so: ```spades:/\<path>/\<to\>/\<spades\>/\<folder\>/SPAdes-3.12.0/spades.py```.
+If SPAdes-3.12.0/ is elsewhere, put the full path to it. eg. ```spades:/<path>/<to>/<spades>/<folder>/SPAdes-3.12.0/spades.py```.
 
 Now you can save and close the phyluce.conf file.
 
@@ -155,9 +155,9 @@ Now you can save and close the phyluce.conf file.
 
 Simply type the following:
 ```
-uceasy assemble clean-fastq/
+uceasy assemble -l logs clean-fastq/
 ```
-UCEasy will create the "assembly.conf" file and use it to execute the the assembly script from PHYLUCE. The final contigs will be in the "spades-assemblies/contigs" directory. The files are actually symbolic links to the contigs.
+UCEasy will create the "assembly.conf" file and use it to execute the the assembly script from PHYLUCE. The final contigs will be in the "spades-assemblies/contigs" directory. The files are symbolic links to the actual contigs.
 ```
 spades-assemblies/contigs/
 ├── SRR10240647.contigs.fasta -> ../SRR10240647_spades/contigs.fasta
@@ -168,3 +168,20 @@ spades-assemblies/contigs/
 ├── SRR10240760.contigs.fasta -> ../SRR10240760_spades/contigs.fasta
 └── SRR10240761.contigs.fasta -> ../SRR10240761_spades/contigs.fasta
 ```
+
+# Extraction and Alignment of UCEs
+
+Download the Tetrapods-UCE-2.5Kv probe set
+```
+wget https://github.com/faircloth-lab/uce-probe-sets/blob/master/uce-2.5k-probe-set/uce-2.5k-probes.fasta
+```
+
+For the final step we are going to produce a matrix with 75% completeness and a second one with 85%.
+```
+$ uceasy align -l logs -o 75p-alignments -i -p 0.75 --phylip spades-assemblies/contigs uce-2.5k-probes.fasta
+$ uceasy align -l logs -o 85p-alignments -i -p 0.85 --phylip spades-assemblies/contigs uce-2.5k-probes.fasta
+```
+
+The final concatenated matrices will be in the "75p-alignments/alinments-raxml" and "85p-alignments/alinments-raxml" folders.
+
+Congratulations you just finished reproducing the work of [Batista et al. 2020](http://dx.doi.org/10.1098/rspb.2019.2400)!
