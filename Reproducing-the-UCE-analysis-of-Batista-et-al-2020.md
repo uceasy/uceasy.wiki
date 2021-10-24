@@ -72,7 +72,6 @@ Our samples uses a different pattern for the reads 1 and 2 (\_1.fastq.gz and \_2
 ```
 $ mkdir logs
 $ uceasy trim --r1 _1.fastq.gz --r2 _2.fastq.gz -o clean-fastq -l logs/ raw-fastq/ uceasy-trim-sheet.csv
-
 ```
 
 # Assembly
@@ -108,8 +107,8 @@ Now we have a working installation of SPAdes under the SPAdes-3.12.0/ directory,
 PHYLUCE provides a configuration file called "phyluce.conf", it resides inside the Anaconda installation folder (miniconda3 for example).
 To find if type ```find -iname phyluce.conf``` and it will show something like this:
 ```
-./\<some-path\>/miniconda3/envs/phyluce/config/phyluce.conf
-./\<some-path\>/miniconda3/pkgs/phyluce-1.6.8-py_0/config/phyluce.conf
+./<some-path>/miniconda3/envs/phyluce/config/phyluce.conf
+./<some-path>/miniconda3/pkgs/phyluce-1.6.8-py_0/config/phyluce.conf
 ```
 Now open **the one under the miniconda3/envs/ directory** using a text editor (like nano or vi) and you'll see something like this.
 ```
