@@ -1,7 +1,7 @@
 ### Quality Control
 ---
 
-The directory ```raw-fastq``` contains untrimmed fastq data. So first step is to clean the read data of adapter contamination and low quality bases. We will use the quality-control command, which is a wrapper for another tool written by Faircloth which is called [Illumiprocessor](https://illumiprocessor.readthedocs.io/en/latest/index.html). To run this command we need to specify a directory with the raw reads and a csv file with adapters and barcode information, use ```raw-fastq``` and ```sheet.csv```.
+The directory ```raw-fastq``` contains untrimmed fastq data. So first step is to clean the read data of adapter contamination and low quality bases. We will use the ```trim``` command, which is a wrapper for another tool written by Faircloth which is called [Illumiprocessor](https://illumiprocessor.readthedocs.io/en/latest/index.html). To run this command we need to specify a directory with the raw reads and a csv file with adapters and barcode information, use ```raw-fastq``` and ```sheet.csv```.
 
 You can prepare a table as follow and save as sheet.csv file. 
 
@@ -14,7 +14,7 @@ You can prepare a table as follow and save as sheet.csv file.
 After preparing your sheet.csv you are ready to run the following command line from UCEasy:
 
 ```
-$ uceasy quality-control raw-fastq/ sheet.csv
+$ uceasy trim raw-fastq/ sheet.csv
 ```
 
 It will create the directory ```clean-fastq``` with the following structure:
