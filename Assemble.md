@@ -1,4 +1,4 @@
-### Assembly
+### Assemble
 
 UCEasy has four options for assembly, [SPades](https://github.com/ablab/spades), [Trinity](https://github.com/trinityrnaseq/trinityrnaseq), [Velvet](https://github.com/dzerbino/velvet) and [ABySS](https://github.com/bcgsc/abyss). You can choose either of them by using the --assembler flag but the default is SPades because it works better in most cases. For the assemble command, provide a directory with the trimmed fastq files obtained in the [Quality-Control](QualityControl-Uceasy) step, ```clean-fastq``` in this example.
 
