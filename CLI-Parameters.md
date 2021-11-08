@@ -1,4 +1,4 @@
-# Quality Control
+# Trim
 ```-j, --threads INTEGER   ``` 
 
 
@@ -71,7 +71,7 @@ Provenance tracking file.
 Show this message and exit.
 
 
-# Assembly
+# Assemble
 ```-a, --assembler TEXT      ``` 
 
 Assembler program to use. Available: spades, trinity, velvet and abyss. (default: spades)
@@ -132,7 +132,7 @@ Sensitivity for reconstructing lowly expressed transcripts. (trinity only)
 Show this message and exit.
 
 
-# Alignment
+# Align
 ```-a, --aligner TEXT        ``` 
 
 
