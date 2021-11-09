@@ -7,3 +7,4 @@
     * 3 [Align](Align)
 * [Creating the CSV file](Creating-the-CSV-file)
 * [CLI Parameters](CLI-Parameters)
+* [Comparison between PHYLUCE and UCEasy commands](Comparison-between-PHYLUCE-and-UCEasy-commands)
